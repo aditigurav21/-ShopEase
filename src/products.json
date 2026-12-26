@@ -1,0 +1,82 @@
+[
+ {
+  "id": 1,
+  "name": "Wireless Headphones",
+  "category": "Electronics",
+  "price": 2499,
+  "rating": 4.5,
+  "stock": 12,
+  "icon": "🎧",
+  "description": "Over-ear Bluetooth headphones with 30-hour battery."
+ },
+ {
+  "id": 2,
+  "name": "Smart Watch",
+  "category": "Electronics",
+  "price": 3999,
+  "rating": 4.2,
+  "stock": 8,
+  "icon": "⌚",
+  "description": "Fitness tracking, notifications and a bright display."
+ },
+ {
+  "id": 3,
+  "name": "Bluetooth Speaker",
+  "category": "Electronics",
+  "price": 1799,
+  "rating": 4.0,
+  "stock": 0,
+  "icon": "🔊",
+  "description": "Compact splash-resistant speaker."
+ },
+ {
+  "id": 4,
+  "name": "Running Shoes",
+  "category": "Fashion",
+  "price": 2999,
+  "rating": 4.6,
+  "stock": 15,
+  "icon": "👟",
+  "description": "Light, cushioned shoes for daily runs."
+ },
+ {
+  "id": 5,
+  "name": "Cotton T-Shirt",
+  "category": "Fashion",
+  "price": 499,
+  "rating": 4.1,
+  "stock": 40,
+  "icon": "👕",
+  "description": "Soft 100% cotton, regular fit."
+ },
+ {
+  "id": 6,
+  "name": "Laptop Backpack",
+  "category": "Fashion",
+  "price": 1499,
+  "rating": 4.4,
+  "stock": 20,
+  "icon": "🎒",
+  "description": "Water-resistant, fits 15.6-inch laptops."
+ },
+ {
+  "id": 7,
+  "name": "Coffee Maker",
+  "category": "Home",
+  "price": 3499,
+  "rating": 4.3,
+  "stock": 6,
+  "icon": "☕",
+  "description": "Drip coffee maker with reusable filter."
+ },
+ {
+  "id": 8,
+  "name": "Desk Lamp",
+  "category": "Home",
+  "price": 899,
+  "rating": 3.9,
+  "stock": 25,
+  "icon": "💡",
+  "description": "Adjustable LED lamp with three brightness levels."
+ }
+]
